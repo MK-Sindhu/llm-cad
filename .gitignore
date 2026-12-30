@@ -1,0 +1,11 @@
+# Large data and generated outputs (not suitable for git)
+mmcad_vol/data/
+mmcad_vol/out/
+
+# Separate repository (K-Jyothish/Jyothish)
+docs/Jyothish/
+
+__pycache__/
+*.pyc
+*.pid
+*.log
